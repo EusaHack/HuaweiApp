@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "C:/Users/EDGAR SALINAS/Downloads/gt5-debug.p12",
+          "storePassword": "0000001B82934EEF80C1D9F980352181D7BD22C44BA48E9DFBE394D3D48C1311B910CA0B6A6C26CA8BE4DE",
+          "keyAlias": "gt5",
+          "keyPassword": "0000001B187E989DEB3BE9BAD6AB1A190E63FCA9077CF1A7D627ACD11E7DF09AE375BD4F33A6984DC5A492",
+          "signAlg": "SHA256withECDSA",
+          "profile": "C:/Users/EDGAR SALINAS/Downloads/EusaHackDebugApp.p7b",
+          "certpath": "C:/Users/EDGAR SALINAS/Downloads/eusaWatch.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.1.1(24)",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": false
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

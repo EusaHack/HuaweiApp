@@ -1,0 +1,149 @@
+.screen {
+  width: 100%; height: 100%; flex-direction: column;
+  justify-content: center; align-items: center;
+  background-color: #101827;
+}
+.pane {
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.title { color: #ffffff; font-size: 29px; text-align: center; margin-bottom: 7px; }
+.hint { color: #a9bad1; font-size: 17px; text-align: center; margin-bottom: 8px; }
+.row {
+  width: 210px;
+  height: 46px;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 5px;
+}
+.slot {
+  width: 43px; height: 41px; margin-left: 3px; margin-right: 3px;
+  border-radius: 8px; color: #ffffff; font-size: 24px;
+}
+.dial {
+  width: 190px;
+  height: 22px;
+  opacity: 0;
+  color: #00000000;
+  selected-color: #00000000;
+}
+.primary {
+  width: 175px; height: 41px; margin-top: 5px;
+  border-radius: 20px; background-color: #40cbb4; color: #101827; font-size: 22px;
+}
+.menu {
+  width: 180px; height: 40px; margin-top: 6px;
+  border-radius: 18px; background-color: #2a3a54; color: #ffffff; font-size: 21px;
+}
+.status { width: 280px; color: #c4d3e7; font-size: 18px; text-align: center; margin-top: 8px; }
+
+.matrix-bg {
+  width: 100%;
+  height: 100%;
+}
+
+.watch-list {
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  background-color: #00000000;
+}
+.watch-spacer {
+  width: 466px;
+  height: 180px;
+  background-color: #00000000;
+}
+.watch-row {
+  width: 466px;
+  height: 106px;
+  justify-content: center;
+  align-items: center;
+  background-color: #00000000;
+}
+.watch-pill {
+  width: 360px;
+  height: 86px;
+  flex-direction: row;
+  align-items: center;
+  border-radius: 43px;
+  background-color: #192434;
+}
+.watch-icon {
+  width: 52px;
+  height: 52px;
+  margin-left: 16px;
+  margin-right: 14px;
+  border-radius: 26px;
+  color: #ffffff;
+  text-align: center;
+  font-size: 26px;
+}
+.icon-server { background-color: #17786f; }
+.icon-ec2 { background-color: #a65313; }
+.icon-pm2 { background-color: #51449e; }
+.watch-label { width: 192px; color: #ffffff; font-size: 29px; }
+.watch-result {
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #00000000;
+}
+.watch-answer {
+  width: 284px;
+  margin-top: 14px;
+  margin-bottom: 18px;
+  color: #ffffff;
+  font-size: 22px;
+  text-align: center;
+}
+
+
+.arc-menu { width: 466px; height: 466px; }
+
+.arc-pill {
+  flex-direction: row;
+  align-items: center;
+  background-color: #e6192434;
+}
+
+.arc-icon {
+  margin-left: 16px;
+  margin-right: 12px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.arc-label { color: #ffffff; }
+
+.arc-dial {
+  width: 20px;
+  height: 10px;
+  left: 223px;
+  top: 24px;
+  opacity: 0;
+  color: #00000000;
+  selected-color: #00000000;
+}
+
+.icon-odoo { background-color: #875a7b; }
+
+.log-list { width: 308px; height: 206px; background-color: #00000000; }
+.log-row { width: 308px; height: 28px; background-color: #00000000; }
+.log-text { width: 302px; height: 28px; color: #ffffff; font-size: 18px; }
+
+
+.log-nav {
+  width: 108px;
+  height: 40px;
+  border-radius: 20px;
+  background-color: #192434;
+  color: #ffffff;
+  font-size: 18px;
+}
+.log-count { width: 66px; color: #ffffff; font-size: 18px; text-align: center; }

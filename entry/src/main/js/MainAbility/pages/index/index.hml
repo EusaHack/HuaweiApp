@@ -1,0 +1,59 @@
+<stack class="screen">
+    <image class="matrix-bg" src="common/craneo_eusapp.png"></image>
+    <div class="pane" show="{{showPair}}">
+        <text class="title">Vincular EusApp</text>
+        <text class="hint">Casilla {{pos}} de 8</text>
+        <div class="row">
+            <input class="slot" type="button" value="{{c1}}" onclick="pick1" style="background-color: #2a3a54;"></input>
+            <input class="slot" type="button" value="{{c2}}" onclick="pick2" style="background-color: #2a3a54;"></input>
+            <input class="slot" type="button" value="{{c3}}" onclick="pick3" style="background-color: #2a3a54;"></input>
+            <input class="slot" type="button" value="{{c4}}" onclick="pick4" style="background-color: #2a3a54;"></input>
+        </div>
+        <div class="row">
+            <input class="slot" type="button" value="{{c5}}" onclick="pick5" style="background-color: #2a3a54;"></input>
+            <input class="slot" type="button" value="{{c6}}" onclick="pick6" style="background-color: #2a3a54;"></input>
+            <input class="slot" type="button" value="{{c7}}" onclick="pick7" style="background-color: #2a3a54;"></input>
+            <input class="slot" type="button" value="{{c8}}" onclick="pick8" style="background-color: #2a3a54;"></input>
+        </div>
+        <slider class="dial" min="0" max="35" value="{{dial}}" ref="codeDial" onchange="changeChar"></slider>
+        <input class="primary" type="button" value="Aceptar" onclick="accept"></input>
+        <text class="status">{{status}}</text>
+    </div>
+    <div class="pane" show="{{showMenu}}">
+        <stack class="arc-menu" show="{{showList}}">
+            <div class="arc-pill" show="{{arcServer.visible}}" onclick="readServer"
+                 style="left: {{arcServer.left}}; top: {{arcServer.top}}; width: {{arcServer.width}}; height: {{arcServer.height}}; border-radius: {{arcServer.radius}};">
+                <text class="arc-icon icon-server" style="width: {{arcServer.icon}}; height: {{arcServer.icon}}; border-radius: {{arcServer.iconRadius}}; font-size: {{arcServer.iconFont}};">S</text>
+                <text class="arc-label" style="width: {{arcServer.label}}; font-size: {{arcServer.font}};">Servidor</text>
+            </div>
+            <div class="arc-pill" show="{{arcEc2.visible}}" onclick="readEc2"
+                 style="left: {{arcEc2.left}}; top: {{arcEc2.top}}; width: {{arcEc2.width}}; height: {{arcEc2.height}}; border-radius: {{arcEc2.radius}};">
+                <text class="arc-icon icon-ec2" style="width: {{arcEc2.icon}}; height: {{arcEc2.icon}}; border-radius: {{arcEc2.iconRadius}}; font-size: {{arcEc2.iconFont}};">E</text>
+                <text class="arc-label" style="width: {{arcEc2.label}}; font-size: {{arcEc2.font}};">AWS EC2</text>
+            </div>
+            <div class="arc-pill" show="{{arcPm2.visible}}" onclick="readPm2"
+                 style="left: {{arcPm2.left}}; top: {{arcPm2.top}}; width: {{arcPm2.width}}; height: {{arcPm2.height}}; border-radius: {{arcPm2.radius}};">
+                <text class="arc-icon icon-pm2" style="width: {{arcPm2.icon}}; height: {{arcPm2.icon}}; border-radius: {{arcPm2.iconRadius}}; font-size: {{arcPm2.iconFont}};">P</text>
+                <text class="arc-label" style="width: {{arcPm2.label}}; font-size: {{arcPm2.font}};">PM2</text>
+            </div>
+            <div class="arc-pill" show="{{arcOdoo.visible}}" onclick="readOdooDate"
+                 style="left: {{arcOdoo.left}}; top: {{arcOdoo.top}}; width: {{arcOdoo.width}}; height: {{arcOdoo.height}}; border-radius: {{arcOdoo.radius}};">
+                <text class="arc-icon icon-odoo" style="width: {{arcOdoo.icon}}; height: {{arcOdoo.icon}}; border-radius: {{arcOdoo.iconRadius}}; font-size: {{arcOdoo.iconFont}};">O</text>
+                <text class="arc-label" style="width: {{arcOdoo.label}}; font-size: {{arcOdoo.font}};">Fecha Odoo</text>
+            </div>
+            <div class="arc-pill" show="{{arcLogs.visible}}" onclick="readLogs"
+                 style="left: {{arcLogs.left}}; top: {{arcLogs.top}}; width: {{arcLogs.width}}; height: {{arcLogs.height}}; border-radius: {{arcLogs.radius}};">
+                <text class="arc-icon icon-odoo" style="width: {{arcLogs.icon}}; height: {{arcLogs.icon}}; border-radius: {{arcLogs.iconRadius}}; font-size: {{arcLogs.iconFont}};">L</text>
+                <text class="arc-label" style="width: {{arcLogs.label}}; font-size: {{arcLogs.font}};">Logs</text>
+            </div>
+            <slider class="arc-dial" min="0" max="40" value="{{menuDial}}"
+                    ref="menuList" onchange="moveArc"></slider>
+        </stack>
+
+        <div class="watch-result" show="{{showResult}}">
+            <text class="title">{{resultTitle}}</text>
+            <text class="watch-answer">{{status}}</text>
+            <input class="primary" type="button" value="Volver" onclick="backToList"></input>
+        </div>
+    </div>
+</stack>
